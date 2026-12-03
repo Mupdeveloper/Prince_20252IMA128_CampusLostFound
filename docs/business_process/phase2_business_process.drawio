@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Campus Lost and Found · BPMN swimlanes" id="capstone">
+    <mxGraphModel page="1" pageWidth="1650" pageHeight="825" grid="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Campus Lost and Found · BPMN swimlanes" style="text;html=1;align=left;verticalAlign=middle;fontSize=30;fontStyle=1;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="36" y="25" width="1450" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Phase II  /  Reporting, claim adjudication, handover and policy monitoring" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=0;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="36" y="77" width="1550" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="l0" value="Student / Staff" style="swimlane;horizontal=0;startSize=190;fillColor=#e7f3f3;swimlaneFillColor=#ffffff;strokeColor=#c9dcdf;fontColor=#123747;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="35" y="125" width="1580" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" value="Lost and Found Officer" style="swimlane;horizontal=0;startSize=190;fillColor=#e7f3f3;swimlaneFillColor=#ffffff;strokeColor=#c9dcdf;fontColor=#123747;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="35" y="260" width="1580" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" value="Oracle PL/SQL &amp; Security" style="swimlane;horizontal=0;startSize=190;fillColor=#e7f3f3;swimlaneFillColor=#ffffff;strokeColor=#c9dcdf;fontColor=#123747;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="35" y="395" width="1580" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" value="Supervisor &amp; APEX" style="swimlane;horizontal=0;startSize=190;fillColor=#e7f3f3;swimlaneFillColor=#ffffff;strokeColor=#c9dcdf;fontColor=#123747;fontStyle=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="35" y="638" width="1580" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="Start" style="ellipse;html=1;strokeWidth=1;strokeColor=#11695e;fillColor=#e7f3f3;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="255" y="175" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="report" value="File lost or found report" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="340" y="170" width="167" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="search" value="Search catalog" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="542" y="170" width="153" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="claim" value="Submit ownership claim" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="735" y="170" width="165" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="receipt" value="Receive item and sign off" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="170" width="176" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="End" style="ellipse;html=1;strokeWidth=3;strokeColor=#11695e;fillColor=#e7f3f3;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1510" y="175" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="review" value="Check ownership evidence" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="735" y="292" width="165" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="owner" value="X" style="rhombus;html=1;strokeColor=#11695e;fillColor=#e7f3f3;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="926" y="297" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="reject" value="Reject claim" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1015" y="274" width="175" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="pend" value="Approval and verified handover" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="332" width="256" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="rejectend" value="End" style="ellipse;html=1;strokeWidth=3;strokeColor=#11695e;fillColor=#e7f3f3;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="273" width="48" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="dbcheck" value="Check campus date and calendar" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="300" y="435" width="194" height="57" as="geometry" />
+        </mxCell>
+        <mxCell id="policy" value="X" style="rhombus;html=1;strokeColor=#11695e;fillColor=#e7f3f3;fontSize=22;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="536" y="437" width="55" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="workflow" value="Audit ALLOWED attempt" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="672" y="437" width="223" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="history" value="Perform validated workflow DML" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="949" y="437" width="204" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="allow" value="Write status history on change" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1213" y="437" width="204" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="denied" value="Audit DENIED autonomously" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="680" y="550" width="215" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="error" value="Return ORA-20001" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="950" y="550" width="185" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="store" value="Audit log" style="shape=cylinder3;whiteSpace=wrap;html=1;strokeColor=#11695e;fillColor=#e7f3f3;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1243" y="550" width="145" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="kpi" value="Review recovery KPIs and audit alerts" style="rounded=1;whiteSpace=wrap;html=1;strokeColor=#547881;fillColor=#ffffff;fontColor=#123747;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="665" width="304" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="start" target="report">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="report" target="search">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="search" target="claim">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="claim" target="review">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="review" target="owner">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="owner" target="reject">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="997" y="325" />
+              <mxPoint x="997" y="297" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="reject" target="rejectend">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e7" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="owner" target="pend">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="954" y="356" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="pend" target="receipt">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="receipt" target="end">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e10" value="DML guard for reports, claims and handovers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#538978;fontColor=#11695e;html=1;dashed=1;" edge="1" parent="1" source="report" target="dbcheck">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="dbcheck" target="policy">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e12" value="Allow" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="policy" target="workflow">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="workflow" target="history">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="history" target="allow">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e15" value="Deny" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="policy" target="denied">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="564" y="578" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="denied" target="error">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#538978;fontColor=#11695e;html=1;dashed=1;" edge="1" parent="1" source="denied" target="store">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="783" y="617" />
+              <mxPoint x="1313" y="617" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#538978;fontColor=#11695e;html=1;dashed=1;" edge="1" parent="1" source="workflow" target="store">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="783" y="523" />
+              <mxPoint x="1313" y="523" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#538978;fontColor=#11695e;html=1;dashed=1;" edge="1" parent="1" source="store" target="kpi">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="owned-q" value="Ownership verified?" style="text;html=1;align=left;verticalAlign=middle;fontSize=13;fontStyle=1;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="883" y="367" width="200" height="19" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="Legend   Circle = event   ·   Rounded rectangle = task   ·   X = exclusive gateway   ·   Cylinder = data store" style="text;html=1;align=left;verticalAlign=middle;fontSize=15;fontStyle=0;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="35" y="778" width="1500" height="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

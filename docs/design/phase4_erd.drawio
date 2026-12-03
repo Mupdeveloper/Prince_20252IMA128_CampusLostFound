@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Campus Lost and Found · 3NF data model" id="capstone">
+    <mxGraphModel page="1" pageWidth="1480" pageHeight="890" grid="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Campus Lost and Found · 3NF data model" style="text;html=1;align=left;verticalAlign=middle;fontSize=30;fontStyle=1;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="36" y="25" width="1450" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Phase IV  /  Seven domain entities and two governance entities" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=0;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="36" y="77" width="1550" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="category" value="&lt;b&gt;ITEM_CATEGORY&lt;/b&gt;&lt;hr&gt;PK category_id&lt;br&gt;UQ category_name&lt;br&gt;description" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;gradientColor=none;strokeColor=#123747;fillColor=#ffffff;fontSize=14;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="42" y="140" width="260" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="location" value="&lt;b&gt;CAMPUS_LOCATION&lt;/b&gt;&lt;hr&gt;PK location_id&lt;br&gt;UQ zone_code&lt;br&gt;building_name&lt;br&gt;floor_detail" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;gradientColor=none;strokeColor=#123747;fillColor=#ffffff;fontSize=14;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="42" y="325" width="260" height="137" as="geometry" />
+        </mxCell>
+        <mxCell id="actor" value="&lt;b&gt;SYSTEM_ACTOR&lt;/b&gt;&lt;hr&gt;PK actor_id&lt;br&gt;actor_role&lt;br&gt;department_code&lt;br&gt;is_active" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;gradientColor=none;strokeColor=#123747;fillColor=#ffffff;fontSize=14;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="42" y="520" width="260" height="137" as="geometry" />
+        </mxCell>
+        <mxCell id="report" value="&lt;b&gt;ITEM_REPORT&lt;/b&gt;&lt;hr&gt;PK report_id&lt;br&gt;FK category_id&lt;br&gt;FK location_id&lt;br&gt;FK reported_by&lt;br&gt;report_type, item_summary&lt;br&gt;report_date, current_status" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;gradientColor=none;strokeColor=#123747;fillColor=#ffffff;fontSize=14;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="560" y="160" width="288" height="167" as="geometry" />
+        </mxCell>
+        <mxCell id="claim" value="&lt;b&gt;CLAIM&lt;/b&gt;&lt;hr&gt;PK claim_id&lt;br&gt;FK report_id, claimant_id&lt;br&gt;FK reviewed_by&lt;br&gt;claim_date, claim_status&lt;br&gt;verification_method" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;gradientColor=none;strokeColor=#123747;fillColor=#ffffff;fontSize=14;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="560" y="470" width="288" height="153" as="geometry" />
+        </mxCell>
+        <mxCell id="history" value="&lt;b&gt;STATUS_HISTORY&lt;/b&gt;&lt;hr&gt;PK history_id&lt;br&gt;FK report_id, changed_by&lt;br&gt;old_status, new_status&lt;br&gt;changed_at, change_reason" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;gradientColor=none;strokeColor=#123747;fillColor=#ffffff;fontSize=14;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="147" width="300" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="handover" value="&lt;b&gt;HANDOVER&lt;/b&gt;&lt;hr&gt;PK handover_id&lt;br&gt;FK UQ claim_id, report_id&lt;br&gt;FK officer_id&lt;br&gt;handover_timestamp&lt;br&gt;verification_code" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;gradientColor=none;strokeColor=#123747;fillColor=#ffffff;fontSize=14;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="445" width="300" height="153" as="geometry" />
+        </mxCell>
+        <mxCell id="holiday" value="&lt;b&gt;HOLIDAYS&lt;/b&gt;&lt;hr&gt;PK holiday_id&lt;br&gt;UQ holiday_date&lt;br&gt;holiday_name" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;gradientColor=none;strokeColor=#11695e;fillColor=#ffffff;fontSize=14;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="42" y="729" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" value="&lt;b&gt;AUDIT_LOG&lt;/b&gt;&lt;hr&gt;PK audit_id&lt;br&gt;audited_at, decision&lt;br&gt;table_name, DML action, detail&lt;br&gt;DB and APEX usernames" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=9;gradientColor=none;strokeColor=#11695e;fillColor=#ffffff;fontSize=14;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="560" y="712" width="360" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" value="1 → many" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="category" target="report">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" value="1 → many" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="location" target="report">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="450" y="375" />
+              <mxPoint x="450" y="246" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" value="reporter" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="actor" target="report">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="492" y="540" />
+              <mxPoint x="492" y="294" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="claimant / reviewer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="actor" target="claim">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" value="1 → many" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="report" target="claim">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" value="1 → many" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="report" target="history">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e6" value="1 → 0 or 1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="report" target="handover">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="1068" y="299" />
+              <mxPoint x="1068" y="468" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="1 → 0 or 1 · same report" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="claim" target="handover">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e8" value="change actor" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="actor" target="history">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="370" y="550" />
+              <mxPoint x="370" y="112" />
+              <mxPoint x="1265" y="112" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="handover officer" style="edgeStyle=orthogonalEdgeStyle;rounded=0;endArrow=block;strokeColor=#547881;fontColor=#11695e;html=1;dashed=0;" edge="1" parent="1" source="actor" target="handover">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="386" y="621" />
+              <mxPoint x="386" y="669" />
+              <mxPoint x="1274" y="669" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" value="PK primary key   ·   FK foreign key   ·   UQ unique   ·   Governance tables shown in green" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontStyle=0;fontColor=#123747;" vertex="1" parent="1">
+          <mxGeometry x="973" y="785" width="480" height="55" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

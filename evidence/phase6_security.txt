@@ -1,0 +1,27 @@
+
+CON_NAME
+------------------------------
+B_20252IMA128_PRINCE_LF_DB
+2098-01-06 | DENIED: DML operations are blocked on weekdays (Monday-Friday).
+2098-01-07 | DENIED: DML operations are blocked on weekdays (Monday-Friday).
+2098-01-08 | DENIED: DML operations are blocked on weekdays (Monday-Friday).
+2098-01-09 | DENIED: DML operations are blocked on weekdays (Monday-Friday).
+2098-01-10 | DENIED: DML operations are blocked on weekdays (Monday-Friday).
+2098-01-04 | DENIED: DML blocked on upcoming-month public holiday (Test-only holiday).
+2098-01-05 | ALLOWED
+2098-01-11 | ALLOWED
+ITEM_REPORT ORA-20001: DENIED: DML operations are blocked on weekdays (Monday-Friday).
+CLAIM ORA-20001: DENIED: DML operations are blocked on weekdays (Monday-Friday).
+HANDOVER ORA-20001: DENIED: DML operations are blocked on weekdays (Monday-Friday).
+PASS: DENIED statement logs survive caller rollback on all three tables
+PASS: bound search and rejected unknown sort key
+
+PL/SQL procedure successfully completed.
+
+
+  AUDIT_ID TABLE_NAME			  DML_AC DECISIO
+---------- ------------------------------ ------ -------
+	 3 HANDOVER			  UPDATE DENIED
+	 2 CLAIM			  UPDATE DENIED
+	 1 ITEM_REPORT			  UPDATE DENIED
+

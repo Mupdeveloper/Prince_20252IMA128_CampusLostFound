@@ -1,0 +1,6 @@
+B_20252IMA128_PRINCE_LF_DB — EM Express
+Oracle XDB status: VALID
+DBMS_XDB_CONFIG.GETHTTPSPORT output: 5502
+TCPS listener endpoint registered on port 5502.
+The local TLS connection closed before sending a peer certificate.
+Browser login verification remains outstanding on the target Oracle instance.

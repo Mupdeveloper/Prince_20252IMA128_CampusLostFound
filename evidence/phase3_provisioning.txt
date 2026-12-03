@@ -1,0 +1,81 @@
+SQL> @/deliverable/insy8311-capstone-20252ima128/database/setup/01_verify_archivelog.sql
+CDB archive verification for B_20252IMA128_PRINCE_LF_DB
+
+NAME      OPEN_MODE            LOG_MODE                                                                                                     
+--------- -------------------- ------------                                                                                                 
+XE        READ WRITE           ARCHIVELOG                                                                                                   
+
+Database log mode              Archive Mode
+Automatic archival             Enabled
+Archive destination            /dev/shm/lf-archive
+Oldest online log sequence     19
+Next log sequence to archive   20
+Current log sequence           20
+
+PL/SQL procedure successfully completed.
+
+SQL> @/deliverable/insy8311-capstone-20252ima128/database/setup/02_create_pdb.sql
+Run from CDB$ROOT with DB_CREATE_FILE_DEST already set.
+Choose a password for the local PDB seed administrator: 
+
+Pluggable database created.
+
+
+Pluggable database altered.
+
+
+Pluggable database altered.
+
+
+System altered.
+
+
+NAME                             OPEN_MODE  RES                                                                                             
+-------------------------------- ---------- ---                                                                                             
+B_20252IMA128_PRINCE_LF_DB       READ WRITE NO                                                                                              
+
+SQL> @/deliverable/insy8311-capstone-20252ima128/database/setup/03_tablespaces_and_user.sql
+
+Session altered.
+
+
+Tablespace created.
+
+
+Tablespace created.
+
+
+Tablespace created.
+
+Choose the PRINCE_ADMIN password for this local PDB: 
+
+User created.
+
+
+Grant succeeded.
+
+
+PL/SQL procedure successfully completed.
+
+
+CON_NAME                                                                                                                                         
+------------------------------                                                                                                                   
+B_20252IMA128_PRINCE_LF_DB                                                                                                                       
+
+TABLESPACE_NAME        CONTENTS              STATUS                                                                                              
+---------------------- --------------------- ---------                                                                                           
+LF_DATA                PERMANENT             ONLINE                                                                                              
+LF_IDX                 PERMANENT             ONLINE                                                                                              
+LF_TEMP                TEMPORARY             ONLINE                                                                                              
+
+
+USERNAME               DEFAULT_TABLESPACE     TEMPORARY_TABLESPACE                                                                               
+---------------------- ---------------------- ----------------------                                                                             
+PRINCE_ADMIN           LF_DATA                LF_TEMP                                                                                            
+
+
+HTTPS_PORT                                                                                                                                       
+----------                                                                                                                                       
+      5502                                                                                                                                       
+
+SQL> spool off

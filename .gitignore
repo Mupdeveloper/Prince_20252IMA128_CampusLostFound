@@ -1,0 +1,14 @@
+NPA_OP1.csv
+npa_reference.csv
+campus_survey.csv
+*.bad
+*.dsc
+*.log
+*.trc
+*.trm
+*.dbf
+*.ctl.local
+__pycache__/
+.env
+ords-config/
+.DS_Store

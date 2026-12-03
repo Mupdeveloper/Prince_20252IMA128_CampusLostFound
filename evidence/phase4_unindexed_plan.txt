@@ -1,0 +1,60 @@
+
+CON_NAME
+------------------------------
+B_20252IMA128_PRINCE_LF_DB
+old   1: alter session set tracefile_identifier='&1'
+new   1: alter session set tracefile_identifier='TX1_UNINDEXED'
+
+Session altered.
+
+old   1: delete from plan_table where statement_id = '&1'
+new   1: delete from plan_table where statement_id = 'TX1_UNINDEXED'
+
+0 rows deleted.
+
+old   1: explain plan set statement_id = '&1' for
+new   1: explain plan set statement_id = 'TX1_UNINDEXED' for
+
+Explained.
+
+old   1: select * from table(dbms_xplan.display('PLAN_TABLE','&1','BASIC +PREDICATE'))
+new   1: select * from table(dbms_xplan.display('PLAN_TABLE','TX1_UNINDEXED','BASIC +PREDICATE'))
+
+PLAN_TABLE_OUTPUT
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+Plan hash value: 3266018500
+
+------------------------------------------------------------
+| Id  | Operation		      | Name		   |
+------------------------------------------------------------
+|   0 | SELECT STATEMENT	      | 		   |
+|   1 |  NESTED LOOPS		      | 		   |
+|   2 |   NESTED LOOPS		      | 		   |
+|   3 |    TABLE ACCESS BY INDEX ROWID| CAMPUS_LOCATION    |
+|*  4 |     INDEX UNIQUE SCAN	      | PK_CAMPUS_LOCATION |
+|   5 |    TABLE ACCESS BY INDEX ROWID| ITEM_CATEGORY	   |
+|*  6 |     INDEX UNIQUE SCAN	      | PK_ITEM_CATEGORY   |
+|*  7 |   TABLE ACCESS FULL	      | ITEM_REPORT	   |
+------------------------------------------------------------
+
+Predicate Information (identified by operation id):
+---------------------------------------------------
+
+   4 - access("L"."LOCATION_ID"=1)
+   6 - access("C"."CATEGORY_ID"=1)
+   7 - filter("R"."CATEGORY_ID"=1 AND "R"."LOCATION_ID"=1 AND
+	      "R"."CURRENT_STATUS"='OPEN')
+
+22 rows selected.
+
+
+Session altered.
+
+600 executions returned 1200 rows.
+
+PL/SQL procedure successfully completed.
+
+
+Session altered.
+
+/opt/oracle/diag/rdbms/xe/XE/trace/XE_ora_847_TX1_UNINDEXED.trc

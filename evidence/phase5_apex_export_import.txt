@@ -1,0 +1,18 @@
+Oracle APEX 24.2 export import verification
+CON_NAME
+------------------------------
+B_20252IMA128_PRINCE_LF_DB
+
+	ID NAME 			OWNER
+---------- ---------------------------- --------------
+       129 Campus Lost and Found	LF_APEX
+
+1 row selected.
+
+
+IMPORTED_PROJECT_PAGES
+----------------------
+		     6
+
+1 row selected.
+

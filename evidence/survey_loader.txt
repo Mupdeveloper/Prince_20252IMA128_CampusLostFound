@@ -1,0 +1,16 @@
+
+SQL*Loader: Release 21.0.0.0.0 - Production on Mon Nov 30 09:37:19 2026
+Version 21.3.0.0.0
+
+Copyright (c) 1982, 2021, Oracle and/or its affiliates.  All rights reserved.
+
+Path used:      Conventional
+Commit point reached - logical record count 250
+Commit point reached - logical record count 322
+
+Table STG_LOST_FOUND_RAW:
+  322 Rows successfully loaded.
+
+Check the log file:
+  /tmp/survey.log
+for more information about the load.

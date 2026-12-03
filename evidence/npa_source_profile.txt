@@ -1,0 +1,6 @@
+Source rows: 88,835
+Duplicate notice identifiers omitted: 0
+Staged rows: 88,835
+Rows with valid pickup datetimes: 88,831
+Rows with invalid pickup datetimes: 4
+Rows with no top-level agency: 18

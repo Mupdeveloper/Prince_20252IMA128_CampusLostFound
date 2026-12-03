@@ -1,0 +1,58 @@
+
+Function created.
+
+No errors.
+
+Procedure created.
+
+No errors.
+
+Procedure created.
+
+No errors.
+
+Trigger created.
+
+No errors.
+
+Trigger created.
+
+No errors.
+
+Trigger created.
+
+No errors.
+
+Trigger created.
+
+No errors.
+
+Trigger created.
+
+No errors.
+
+Trigger created.
+
+No errors.
+
+CON_NAME
+------------------------------
+B_20252IMA128_PRINCE_LF_DB
+
+no rows selected
+
+
+OBJECT_TYPE		VALID_OBJECTS
+----------------------- -------------
+FUNCTION			    5
+PACKAGE 			    2
+PACKAGE BODY			    2
+PROCEDURE			    6
+TRIGGER 			    6
+VIEW				    5
+
+6 rows selected.
+
+
+PL/SQL procedure successfully completed.
+

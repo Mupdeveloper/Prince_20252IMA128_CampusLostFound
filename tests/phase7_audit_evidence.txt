@@ -1,0 +1,25 @@
+SQL> @queries\02_audit_log.sql
+
+PDB_NAME
+------------------------------------
+B_20252IMA128_PRINCE_LF_DB
+
+
+      ID AUDIT_TIME          TABLE_NAME   ACTION DECISION DB_USER
+-------- ------------------- ------------ ------ -------- ----------------
+APP USER AND REASON
+--------------------------------------------------------------------------
+       3 2026-12-01 12:37:20 HANDOVER     UPDATE DENIED   PRINCE_ADMIN
+(SQL session) | DENIED: DML operations are blocked on weekdays
+(Monday-Friday).
+
+       2 2026-12-01 12:37:20 CLAIM        UPDATE DENIED   PRINCE_ADMIN
+(SQL session) | DENIED: DML operations are blocked on weekdays
+(Monday-Friday).
+
+       1 2026-12-01 12:37:20 ITEM_REPORT  UPDATE DENIED   PRINCE_ADMIN
+(SQL session) | DENIED: DML operations are blocked on weekdays
+(Monday-Friday).
+
+
+SQL> SPOOL OFF

@@ -1,0 +1,38 @@
+SQL> @tests\05_benchmark_query.sql TX2_INDEXED
+
+B_20252IMA128_PRINCE_LF_DB                                                                                                                                    
+old   1: alter session set tracefile_identifier='&1'
+new   1: alter session set tracefile_identifier='TX2_INDEXED'
+old   1: delete from plan_table where statement_id = '&1'
+new   1: delete from plan_table where statement_id = 'TX2_INDEXED'
+old   1: explain plan set statement_id = '&1' for
+new   1: explain plan set statement_id = 'TX2_INDEXED' for
+old   1: select * from table(dbms_xplan.display('PLAN_TABLE','&1','BASIC +PREDICATE'))
+new   1: select * from table(dbms_xplan.display('PLAN_TABLE','TX2_INDEXED','BASIC +PREDICATE'))
+
+Plan hash value: 110479757                                                                                                                                    
+                                                                                                                                                              
+-------------------------------------------------------------------                                                                                           
+| Id  | Operation                            | Name               |                                                                                           
+-------------------------------------------------------------------                                                                                           
+|   0 | SELECT STATEMENT                     |                    |                                                                                           
+|   1 |  NESTED LOOPS                        |                    |                                                                                           
+|   2 |   NESTED LOOPS                       |                    |                                                                                           
+|   3 |    TABLE ACCESS BY INDEX ROWID       | CAMPUS_LOCATION    |                                                                                           
+|*  4 |     INDEX UNIQUE SCAN                | PK_CAMPUS_LOCATION |                                                                                           
+|   5 |    TABLE ACCESS BY INDEX ROWID       | ITEM_CATEGORY      |                                                                                           
+|*  6 |     INDEX UNIQUE SCAN                | PK_ITEM_CATEGORY   |                                                                                           
+|   7 |   TABLE ACCESS BY INDEX ROWID BATCHED| ITEM_REPORT        |                                                                                           
+|*  8 |    INDEX RANGE SCAN                  | IX_REPORT_SEARCH   |                                                                                           
+-------------------------------------------------------------------                                                                                           
+                                                                                                                                                              
+Predicate Information (identified by operation id):                                                                                                           
+---------------------------------------------------                                                                                                           
+                                                                                                                                                              
+   4 - access("L"."LOCATION_ID"=1)                                                                                                                            
+   6 - access("C"."CATEGORY_ID"=1)                                                                                                                            
+   8 - access("R"."CATEGORY_ID"=1 AND "R"."LOCATION_ID"=1 AND                                                                                                 
+              "R"."CURRENT_STATUS"='OPEN')                                                                                                                    
+600 executions returned 1200 rows.                                                                                                                            
+C:\APP\LENNO\PRODUCT\21C\diag\rdbms\xe\xe\trace\xe_ora_28948_TX2_INDEXED.trc                                                                                  
+SQL> SPOOL OFF

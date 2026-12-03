@@ -1,0 +1,8 @@
+Oracle APEX 24.2.0 / ORDS 24.4.0
+PDB: B_20252IMA128_PRINCE_LF_DB
+PASS officer authenticated and live dashboard KPIs loaded.
+PASS officer queue and controls rendered.
+PASS supplied NPA dataset populated the independent reference page.
+PASS student filtered the found catalog, and the officer link is hidden.
+PASS student report submission reached Oracle and displayed the Monday denial.
+PASS claim form and verification options rendered.

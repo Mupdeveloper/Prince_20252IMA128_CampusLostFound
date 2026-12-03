@@ -1,0 +1,20 @@
+.t-Body-contentInner {max-width: 1200px; margin: 0 auto;}
+.lf-heading {background: #123747; color: #f4fcff; padding: clamp(24px, 5vw, 52px); border-radius: 16px;}
+.lf-brand {font-size: 12px; letter-spacing: .12em; font-weight: 750; color: #9ce1d7;}
+.lf-nav {display:flex; flex-wrap:wrap; gap: 8px; margin: 18px 0 26px;}
+.lf-nav a {display:inline-block; padding: 7px 12px; border-radius: 6px; color: #f4fcff; text-decoration:none; background: #254e5e;}
+.lf-nav a:hover, .lf-nav a[aria-current=page] {background:#a5e7dc; color:#133646;}
+.lf-heading h1 {font-size: clamp(27px, 5vw, 46px); line-height: 1.05; margin: 0 0 12px; color: inherit;}
+.lf-heading p {font-size:16px; margin:0; line-height:1.55; color:#d5ecee;}
+.lf-db {font: 12px/1.4 monospace; color:#526772; margin:10px 0 14px; overflow-wrap:anywhere;}
+.lf-kpis {display:grid; grid-template-columns:repeat(auto-fit,minmax(155px,1fr)); gap:12px; margin: 8px 0 16px;}
+.lf-metric {border:1px solid #d9e6e8; background:#f4faf9; border-radius:12px; padding:17px;}
+.lf-metric h3 {color:#274f5a; font-size:13px; margin:0 0 13px;}
+.lf-metric p {color:#113947; font-size:29px; font-weight:750; margin:0; line-height:1.2;}
+.lf-table {overflow:auto; border:1px solid #d9e6e8; border-radius:10px; background:#fff;}
+.lf-table table {width:100%; border-collapse:collapse; min-width:460px; text-align:left;}
+.lf-table th,.lf-table td {padding:11px 15px; border-bottom:1px solid #e6eff0; vertical-align:top;}
+.lf-table th {background:#e9f5f3; color:#244a55; font-weight:700; white-space:nowrap;}
+.lf-table tbody tr:last-child td {border-bottom:0;}
+.lf-note {font-size:13px; color:#4b6470; margin:14px 0;}
+.lf-title {font-size:21px; font-weight:750; margin:18px 0 12px; color:#123747;}

@@ -1,0 +1,181 @@
+
+TKPROF: Release 21.0.0.0.0 - Development on Mon Nov 30 09:40:53 2026
+
+Copyright (c) 1982, 2021, Oracle and/or its affiliates.  All rights reserved.
+
+Trace file: /opt/oracle/diag/rdbms/xe/XE/trace/XE_ora_865_TX2_INDEXED.trc
+Sort options: default
+
+********************************************************************************
+count    = number of times OCI procedure was executed
+cpu      = cpu time in seconds executing 
+elapsed  = elapsed time in seconds executing
+disk     = number of physical reads of buffers from disk
+query    = number of buffers gotten for consistent read
+current  = number of buffers gotten in current mode (usually for update)
+rows     = number of rows processed by the fetch or execute call
+********************************************************************************
+
+SQL ID: 5t10uu7v11s5t Plan Hash: 0
+
+BEGIN DBMS_OUTPUT.ENABLE(NULL); END;
+
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           1
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        2      0.00       0.00          0          0          0           1
+
+Misses in library cache during parse: 0
+Optimizer mode: ALL_ROWS
+Parsing user id: 109  
+********************************************************************************
+
+declare
+  l_rows number := 0;
+begin
+  for n in 1 .. 600 loop
+    for r in (
+      select /* LF_BENCH_SEARCH */ r.report_id, r.item_summary, c.category_name, l.building_name
+      from item_report r
+      join item_category c on c.category_id=r.category_id
+      join campus_location l on l.location_id=r.location_id
+      where r.category_id = 1 and r.location_id = 1 and r.current_status='OPEN'
+    ) loop
+      l_rows := l_rows + 1;
+    end loop;
+  end loop;
+  dbms_output.put_line('600 executions returned ' || l_rows || ' rows.');
+end;
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.01       0.00          0          0          0           1
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        2      0.01       0.01          0          0          0           1
+
+Misses in library cache during parse: 1
+Optimizer mode: ALL_ROWS
+Parsing user id: 109  
+********************************************************************************
+
+SQL ID: 7gbasm3zvbd15 Plan Hash: 110479757
+
+SELECT R.REPORT_ID, R.ITEM_SUMMARY, C.CATEGORY_NAME, L.BUILDING_NAME 
+FROM
+ ITEM_REPORT R JOIN ITEM_CATEGORY C ON C.CATEGORY_ID=R.CATEGORY_ID JOIN 
+  CAMPUS_LOCATION L ON L.LOCATION_ID=R.LOCATION_ID WHERE R.CATEGORY_ID = 1 
+  AND R.LOCATION_ID = 1 AND R.CURRENT_STATUS='OPEN' 
+
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          1           0
+Execute    600      0.00       0.00          0          0          0           0
+Fetch      600      0.00       0.00          0       4200          0        1200
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total     1201      0.00       0.00          0       4200          1        1200
+
+Misses in library cache during parse: 1
+Optimizer mode: ALL_ROWS
+Parsing user id: 109     (recursive depth: 1)
+Number of plan statistics captured: 1
+
+Rows (1st) Rows (avg) Rows (max)  Row Source Operation
+---------- ---------- ----------  ---------------------------------------------------
+         2          2          2  NESTED LOOPS  (cr=7 pr=0 pw=0 time=54 us starts=1 cost=2 size=870 card=3)
+         1          1          1   NESTED LOOPS  (cr=4 pr=0 pw=0 time=28 us starts=1 cost=0 size=100 card=1)
+         1          1          1    TABLE ACCESS BY INDEX ROWID CAMPUS_LOCATION (cr=2 pr=0 pw=0 time=16 us starts=1 cost=0 size=55 card=1)
+         1          1          1     INDEX UNIQUE SCAN PK_CAMPUS_LOCATION (cr=1 pr=0 pw=0 time=11 us starts=1 cost=0 size=0 card=1)(object id 75939)
+         1          1          1    TABLE ACCESS BY INDEX ROWID ITEM_CATEGORY (cr=2 pr=0 pw=0 time=11 us starts=1 cost=0 size=45 card=1)
+         1          1          1     INDEX UNIQUE SCAN PK_ITEM_CATEGORY (cr=1 pr=0 pw=0 time=6 us starts=1 cost=0 size=0 card=1)(object id 75937)
+         2          2          2   TABLE ACCESS BY INDEX ROWID BATCHED ITEM_REPORT (cr=3 pr=0 pw=0 time=27 us starts=1 cost=2 size=570 card=3)
+         2          2          2    INDEX RANGE SCAN IX_REPORT_SEARCH (cr=2 pr=0 pw=0 time=15 us starts=1 cost=1 size=0 card=3)(object id 80120)
+
+********************************************************************************
+
+SQL ID: 9babjv8yq8ru3 Plan Hash: 0
+
+BEGIN DBMS_OUTPUT.GET_LINES(:LINES, :NUMLINES); END;
+
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           1
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        2      0.00       0.00          0          0          0           1
+
+Misses in library cache during parse: 0
+Optimizer mode: ALL_ROWS
+Parsing user id: 109  
+********************************************************************************
+
+SQL ID: aam2chsgpj7mb Plan Hash: 0
+
+alter session set sql_trace=false
+
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        1      0.00       0.00          0          0          0           0
+Execute      1      0.00       0.00          0          0          0           0
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        2      0.00       0.00          0          0          0           0
+
+Misses in library cache during parse: 0
+Parsing user id: 109  
+
+
+
+********************************************************************************
+
+OVERALL TOTALS FOR ALL NON-RECURSIVE STATEMENTS
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        4      0.00       0.00          0          0          0           0
+Execute      4      0.01       0.00          0          0          0           3
+Fetch        0      0.00       0.00          0          0          0           0
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total        8      0.01       0.01          0          0          0           3
+
+Misses in library cache during parse: 1
+
+
+OVERALL TOTALS FOR ALL RECURSIVE STATEMENTS
+
+call     count       cpu    elapsed       disk      query    current        rows
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+Parse        2      0.00       0.00          0          0          1           0
+Execute    603      0.00       0.00          0          2          3           1
+Fetch      602      0.00       0.00          0       4204          0        1202
+------- ------  -------- ---------- ---------- ---------- ----------  ----------
+total     1207      0.00       0.00          0       4206          4        1203
+
+Misses in library cache during parse: 1
+
+    5  user  SQL statements in session.
+    3  internal SQL statements in session.
+    8  SQL statements in session.
+********************************************************************************
+Trace file: /opt/oracle/diag/rdbms/xe/XE/trace/XE_ora_865_TX2_INDEXED.trc
+Trace file compatibility: 12.2.0.0
+Sort options: default
+
+       1  session in tracefile.
+       5  user  SQL statements in trace file.
+       3  internal SQL statements in trace file.
+       8  SQL statements in trace file.
+       8  unique SQL statements in trace file.
+    1906  lines in trace file.
+       0  elapsed seconds in trace file.
+
+

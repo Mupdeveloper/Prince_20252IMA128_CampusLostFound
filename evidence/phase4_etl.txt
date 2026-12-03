@@ -1,0 +1,79 @@
+
+CON_NAME
+--------------------------------
+B_20252IMA128_PRINCE_LF_DB
+
+
+INCOMING_SURVEY_ROWS
+--------------------
+		 322
+
+
+PL/SQL procedure successfully completed.
+
+
+REASON
+--------------------------------------------------------------------------------
+ ROW_COUNT
+----------
+Duplicate response code
+	 1
+
+Invalid identifier or closed-choice response
+	 1
+
+
+
+CLEANED_SURVEY_ROWS
+-------------------
+		320
+
+
+0 rows merged.
+
+
+0 rows merged.
+
+
+320 rows merged.
+
+
+Commit complete.
+
+
+STORED_SURVEY_ROWS
+------------------
+	       320
+
+
+CON_NAME
+------------------------------
+B_20252IMA128_PRINCE_LF_DB
+
+211 rows deleted.
+
+
+211 rows created.
+
+
+Commit complete.
+
+
+STAGED_NOTICES AGGREGATED_NOTICES INVALID_DATES AGENCY_MONTH_GROUPS
+-------------- ------------------ ------------- -------------------
+	 88835		    88831	      4 		211
+
+
+PICKUP_    NOTICES
+------- ----------
+2026-05       1533
+2026-06      14643
+2026-07      15581
+2026-08      15415
+2026-09      15020
+2026-10      14810
+2026-11      11828
+2102-10 	 1
+
+8 rows selected.
+

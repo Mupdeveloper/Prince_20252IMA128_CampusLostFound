@@ -1,0 +1,28 @@
+
+CON_NAME
+------------------------------
+B_20252IMA128_PRINCE_LF_DB
+
+Table created.
+
+
+1 row created.
+
+ORA-00001: unique constraint (PRINCE_ADMIN.PK_LF_PK_TEST) violated
+ORA-00001: unique constraint (PRINCE_ADMIN.UQ_ITEM_CATEGORY_NAME) violated
+ORA-02291: integrity constraint (PRINCE_ADMIN.FK_REPORT_CATEGORY) violated -
+parent key not found
+ORA-02290: check constraint (PRINCE_ADMIN.CK_ITEM_REPORT_TYPE) violated
+ORA-02290: check constraint (PRINCE_ADMIN.CK_ITEM_REPORT_STATUS) violated
+ORA-02292: integrity constraint (PRINCE_ADMIN.FK_SURVEY_CATEGORY) violated -
+child record found
+PASS: PK, alternate uniqueness, FK, CHECK, and restricted parent delete
+
+PL/SQL procedure successfully completed.
+
+
+Rollback complete.
+
+
+Table dropped.
+

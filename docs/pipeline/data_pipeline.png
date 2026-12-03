@@ -1,0 +1,81 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="UUlQhvzqousJsIkIYceq">
+    <mxGraphModel dx="3666" dy="3847" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-19" edge="1" parent="1" source="Kxnr1L4FfAekg7Wtmq2t-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=0;strokeWidth=3;" target="Kxnr1L4FfAekg7Wtmq2t-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;b&gt;&lt;u&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;5. Business logic&lt;/font&gt;&lt;/u&gt;&lt;/b&gt;&lt;br/&gt;PL/SQL package, procedures and functions&lt;br/&gt;Register reports, review claims and verify handovers&lt;br/&gt;Aging cursor and window-function reports&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="380" x="410" y="-280" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-15" edge="1" parent="1" source="Kxnr1L4FfAekg7Wtmq2t-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=3;endArrow=classic;endFill=0;" target="Kxnr1L4FfAekg7Wtmq2t-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;b&gt;&lt;u&gt;3. Oracle database&lt;/u&gt;&lt;/b&gt;&lt;/font&gt;&lt;br/&gt;B_20252IMA128_PRINCE_LF_DB&lt;br/&gt;PRINCE_ADMIN · LF_DATA · LF_IDX · LF_TEMP&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="330" x="370" y="-950" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;b&gt;&lt;u&gt;8. Results&lt;/u&gt;&lt;/b&gt;&lt;/font&gt;&lt;br/&gt;Demo dashboard: 18 open reports, 9 verified handovers&lt;br/&gt;33.33% recovery rate&lt;br/&gt;Source data: 88,831 notices summarized&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="390" x="-780" y="-590" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-18" edge="1" parent="1" source="Kxnr1L4FfAekg7Wtmq2t-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Kxnr1L4FfAekg7Wtmq2t-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="-210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-20" edge="1" parent="1" source="Kxnr1L4FfAekg7Wtmq2t-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.418;entryY=1.014;entryDx=0;entryDy=0;endArrow=classic;endFill=0;strokeWidth=4;" target="Kxnr1L4FfAekg7Wtmq2t-6">
+          <mxGeometry relative="1" x="0.1887" as="geometry">
+            <Array as="points">
+              <mxPoint x="-85" y="-100" />
+              <mxPoint x="-641.3" y="-100" />
+            </Array>
+            <mxPoint x="-180" y="-50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;u&gt;&lt;b&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;6. Security and audit&lt;/font&gt;&lt;/b&gt;&lt;/u&gt;&lt;br&gt;Triggers block weekday and holiday writes&lt;br&gt;Role checks and bound search inputs&lt;br&gt;DENIED attempts stay in the audit log after rollback&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="390" x="-280" y="-280" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-21" edge="1" parent="1" source="Kxnr1L4FfAekg7Wtmq2t-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.445;entryY=0.989;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=0;strokeWidth=4;" target="Kxnr1L4FfAekg7Wtmq2t-4">
+          <mxGeometry relative="1" x="0.0082" as="geometry">
+            <Array as="points">
+              <mxPoint x="-663.56" y="-310" />
+              <mxPoint x="-663.56" y="-310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;b&gt;&lt;u&gt;7. Live APEX app&lt;/u&gt;&lt;/b&gt;&lt;/font&gt;&lt;br/&gt;Oracle APEX 24.2 with ORDS 24.4&lt;br/&gt;Reads Oracle views and calls PL/SQL&lt;br/&gt;Student search and officer desk&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="330" x="-780" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-12" edge="1" parent="1" source="Kxnr1L4FfAekg7Wtmq2t-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=0;strokeWidth=3;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Kxnr1L4FfAekg7Wtmq2t-3">
+          <mxGeometry relative="1" x="-0.8702" as="geometry">
+            <Array as="points">
+              <mxPoint x="95" y="-1020" />
+              <mxPoint x="535" y="-1020" />
+            </Array>
+            <mxPoint x="670" y="-960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;b&gt;&lt;u&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;2. Quality checks and design&lt;/font&gt;&lt;/u&gt;&lt;/b&gt;&lt;br&gt;0 duplicate IDs · 18 missing agency names · 4 invalid dates&lt;br&gt;Unnormalized data → 3NF · ERD and data dictionary&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="420" x="-230" y="-960" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-16" edge="1" parent="1" source="Kxnr1L4FfAekg7Wtmq2t-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=classic;endFill=0;strokeWidth=3;" target="Kxnr1L4FfAekg7Wtmq2t-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;u style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;b&gt;4. Clean and load&lt;/b&gt;&lt;/font&gt;&lt;/u&gt;&lt;br/&gt;Python prepares the CSV for SQL*Loader&lt;br/&gt;88,835 NPA rows loaded → 88,831 summarized&lt;br/&gt;322 practice survey rows → 320 valid responses&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="330" x="370" y="-580" as="geometry" />
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-10" edge="1" parent="1" source="Kxnr1L4FfAekg7Wtmq2t-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.003;entryY=0.44;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=0;strokeWidth=3;" target="Kxnr1L4FfAekg7Wtmq2t-7">
+          <mxGeometry relative="1" x="-0.0099" as="geometry">
+            <Array as="points">
+              <mxPoint x="-490" y="-893.9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Kxnr1L4FfAekg7Wtmq2t-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;align=center;" value="&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;text-decoration-line: underline; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;u style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;1.Data source&lt;/b&gt;&lt;/font&gt;&lt;/u&gt;&lt;/span&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;ul&gt;&lt;li&gt;Raw CSV: &lt;code dir=&quot;ltr&quot;&gt;NPA_OP1.csv&lt;/code&gt;&lt;/li&gt;&lt;li&gt;Publisher: Taiwan National Police Administration&lt;/li&gt;&lt;li&gt;Size: &lt;strong style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;88,835 rows · 28,976,972 bytes&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;Licence: Open Government Data License 1.0&lt;/li&gt;&lt;li&gt;Source: &lt;code dir=&quot;ltr&quot;&gt;data.gov.tw/en/datasets/7317&lt;/code&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="340" x="-650" y="-1130" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

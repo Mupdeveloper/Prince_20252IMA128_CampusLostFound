@@ -1,0 +1,20 @@
+
+CON_NAME
+------------------------------
+B_20252IMA128_PRINCE_LF_DB
+
+GRANTEE 		 TABLE_NAME			PRIVILEGE
+------------------------ ------------------------------ --------------
+LF_APEX 		 PKG_LF_APEX			EXECUTE
+LF_APEX 		 VW_LF_CATEGORIES		SELECT
+LF_APEX 		 VW_LF_LOCATIONS		SELECT
+LF_APP_ROLE		 PKG_LF_APEX			EXECUTE
+LF_APP_ROLE		 VW_LF_CATEGORIES		SELECT
+LF_APP_ROLE		 VW_LF_LOCATIONS		SELECT
+
+6 rows selected.
+
+PASS: LF_APEX has no DBA grant or direct access to protected operational tables.
+
+PL/SQL procedure successfully completed.
+
