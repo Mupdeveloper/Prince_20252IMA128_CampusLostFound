@@ -1,9 +1,8 @@
 ---
 title: "Campus Lost and Found"
-subtitle: "A first-project guide to Oracle Database, APEX and GitHub"
-author: "Mukunzi Prince · 20252IMA128 · Group B (Tuesday) · AUCA INSY 8311"
-lang: en
----
+ "A first-project guide to Oracle Database, APEX and GitHub"
+name: "Mukunzi Prince · 20252IMA128 · Group B (Tuesday) 
+
 
 # 1. Your starting point
 
